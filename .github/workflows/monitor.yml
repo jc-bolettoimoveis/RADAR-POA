@@ -1,7 +1,9 @@
 name: Radar de Captação
 
 on:
-  workflow_dispatch:        # pausa temporaria: somente execucao manual durante migracao
+  schedule:
+    - cron: "0 10,15,21 * * *"   # 3x por dia: 7h, 12h e 18h de Brasília
+  workflow_dispatch:        # botão "Run workflow" para rodar manualmente
 
 permissions:
   contents: write
