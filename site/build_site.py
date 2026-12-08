@@ -216,8 +216,8 @@ if(sessionStorage.getItem('gok')==='1'){document.addEventListener('DOMContentLoa
     <div id="msTipo"></div>
     <div id="msStatus"></div>
     <div class="chips">
-      <button class="chip on" data-d="1">Hoje</button>
-      <button class="chip" data-d="7">7 dias</button>
+      <button class="chip" data-d="1">Hoje</button>
+      <button class="chip on" data-d="7">7 dias</button>
       <button class="chip" data-d="30">30 dias</button>
       <button class="chip" data-d="0">Tudo</button>
     </div>
@@ -256,7 +256,7 @@ __SCRIPTS_DADOS__
 <script>
 const $=s=>document.querySelector(s);
 $('#gen').textContent='Atualizado: '+GERADO_EM;
-let days=1, tipoSel='', filtradas=[];
+let days=7, tipoSel='', filtradas=[];
 const uniq=a=>[...new Set(a.filter(Boolean))].sort();
 const SEL={};
 function makeMS(id,label,items){
@@ -312,7 +312,7 @@ const GEST=JSON.parse(localStorage.getItem('radar_gestao')||'{}');
 window.gDe=u=>GEST[u]||{st:'novo',tel:'',obs:'',corretor:'',captado_em:''};
 window.setG=(u,k,v)=>{const g={...gDe(u)};g[k]=v;
   if(k==='st'){g.captado_em=(v==='captado_nosso')?(g.captado_em||new Date().toISOString().slice(0,10)):(v==='descartado'?g.captado_em:'')}
-  GEST[u]=g;localStorage.setItem('radar_gestao',JSON.stringify(GEST));if(k==='st'||k==='tel'||k==='corretor')render();};
+  GEST[u]=g;localStorage.setItem('radar_gestao',JSON.stringify(GEST));if(k==='st'||k==='tel'||k==='corretor')render(true);};
 window.scriptDe=l=>`Olá! Tudo bem? Sou da Boletto Imóveis, aqui de Porto Alegre. Vi que o imóvel ${l.titulo||''}${l.endereco?' na '+l.endereco:l.bairro?' no bairro '+l.bairro:''} está à venda. Trabalhamos com a Rede Gaúcha de Imóveis (60+ imobiliárias vendendo juntas) e temos clientes buscando nessa região. Posso te apresentar nossa proposta de divulgação, sem exclusividade obrigatória?`;
 function valorDe(l){
   if(l.tipo==='locacao'){const al=l.preco_locacao||0;return (fcond.checked&&l.condominio)?al+l.condominio:al;}
@@ -350,7 +350,10 @@ function specsDe(l){
           l.vagas?l.vagas+' vaga'+(l.vagas>1?'s':''):null,l.banheiros?l.banheiros+' banh.':null,
           l.area?Math.round(l.area)+' m²':null].filter(Boolean).join(' · ');
 }
-function render(){
+// mostra os cards aos poucos: desenhar 100 mil de uma vez travava o navegador
+const LOTE=120;let mostrando=LOTE;
+function render(manterLote){
+  if(!manterLote)mostrando=LOTE;
   filtradas=LISTINGS.filter(passa);
   const ORD={
     recentes:(a,b)=>(b.detectado_em||'').localeCompare(a.detectado_em||''),
@@ -363,8 +366,8 @@ function render(){
     ficha:(a,b)=>(b.completude||0)-(a.completude||0),
   };
   filtradas.sort(ORD[ford.value]||ORD.recentes);
-  $('#stats').textContent=filtradas.length+' imóvel(is) · acumulado total: '+LISTINGS.length;
-  $('#grid').innerHTML=filtradas.map(l=>{
+  $('#stats').textContent=filtradas.length.toLocaleString('pt-BR')+' imóvel(is)'+(filtradas.length>mostrando?' · mostrando os primeiros '+mostrando.toLocaleString('pt-BR'):'')+' · acumulado total: '+LISTINGS.length.toLocaleString('pt-BR');
+  $('#grid').innerHTML=filtradas.slice(0,mostrando).map(l=>{
     const hoje=daysAgo(l.detectado_em)<=1, comp=l.completude||0;
     const custos=[l.condominio_fmt?'Cond. '+l.condominio_fmt:null,l.iptu_fmt?'IPTU '+l.iptu_fmt:null].filter(Boolean).join(' · ');
     return `<div class="card">
@@ -406,6 +409,13 @@ function render(){
         <a class="go" href="${l.url}" target="_blank" rel="noopener">Ver anúncio ↗</a>
       </div></div>`}).join('');
   $('#empty').style.display=filtradas.length?'none':'block';
+  let mais=document.getElementById('maisCards');
+  if(!mais){mais=document.createElement('button');mais.id='maisCards';mais.className='btn';
+    mais.style.cssText='display:block;margin:18px auto;padding:10px 22px';
+    mais.onclick=()=>{mostrando+=LOTE*3;render(true)};$('#grid').after(mais);}
+  const resto=filtradas.length-mostrando;
+  mais.style.display=resto>0?'block':'none';
+  mais.textContent=resto>0?`Mostrar mais (${resto.toLocaleString('pt-BR')} restantes)`:'';
 }
 $('#csv').onclick=()=>{
   const cols=['status','prioridade','imobiliaria','tipo_imovel','empreendimento','endereco','numero','bairro','cidade','dorms','suites','vagas','banheiros','area','preco_num','preco_locacao','condominio','iptu','codigo','completude','endereco_nivel','grupo','etapa','latitude','longitude','detectado_em','removido_em','url','gestao_status','gestao_corretor','gestao_captado_em','gestao_tel','gestao_obs'];
