@@ -26697,6 +26697,7 @@
   "https://www.auxiliadorapredial.com.br/imovel/venda/57241",
   "https://www.auxiliadorapredial.com.br/imovel/venda/57253",
   "https://www.auxiliadorapredial.com.br/imovel/venda/57371",
+  "https://www.auxiliadorapredial.com.br/imovel/venda/57375",
   "https://www.auxiliadorapredial.com.br/imovel/venda/57410",
   "https://www.auxiliadorapredial.com.br/imovel/venda/57423",
   "https://www.auxiliadorapredial.com.br/imovel/venda/57428",
@@ -31921,6 +31922,7 @@
   "https://www.auxiliadorapredial.com.br/imovel/venda/738817",
   "https://www.auxiliadorapredial.com.br/imovel/venda/738820",
   "https://www.auxiliadorapredial.com.br/imovel/venda/738889",
+  "https://www.auxiliadorapredial.com.br/imovel/venda/738895",
   "https://www.auxiliadorapredial.com.br/imovel/venda/73892",
   "https://www.auxiliadorapredial.com.br/imovel/venda/738927",
   "https://www.auxiliadorapredial.com.br/imovel/venda/738928",
@@ -36952,6 +36954,7 @@
   "https://www.auxiliadorapredial.com.br/imovel/venda/784921",
   "https://www.auxiliadorapredial.com.br/imovel/venda/784924",
   "https://www.auxiliadorapredial.com.br/imovel/venda/784926",
+  "https://www.auxiliadorapredial.com.br/imovel/venda/784929",
   "https://www.auxiliadorapredial.com.br/imovel/venda/784940",
   "https://www.auxiliadorapredial.com.br/imovel/venda/784960",
   "https://www.auxiliadorapredial.com.br/imovel/venda/784963",
@@ -47182,10 +47185,7 @@
   "https://www.auxiliadorapredial.com.br/imovel/venda/99793",
   "https://www.auxiliadorapredial.com.br/imovel/venda/99810",
   "https://www.auxiliadorapredial.com.br/imovel/venda/99992",
-  "https://www.auxiliadorapredial.com.br/imovel/venda/99994",
-  "https://www.auxiliadorapredial.com.br/imovel/venda/57375",
-  "https://www.auxiliadorapredial.com.br/imovel/venda/738895",
-  "https://www.auxiliadorapredial.com.br/imovel/venda/784929"
+  "https://www.auxiliadorapredial.com.br/imovel/venda/99994"
  ],
  "guarida": [
   "https://guarida.com.br/imovel/alugar/aberta-dos-morros-porto-alegre-rs/casa-sobrado/26190",
@@ -77628,6 +77628,7 @@
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-geraldo-porto-alegre-ag-238-cod-74178523",
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-geraldo-porto-alegre-ag-51-cod-56361694",
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-geraldo-porto-alegre-ag-61-cod-74152463",
+  "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-joao-porto-alegre-ag-210-cod-74005213",
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-joao-porto-alegre-ag-3-cod-74039742",
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-joao-porto-alegre-ag-3-cod-74172613",
   "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-jose-porto-alegre-ag-8-cod-9989535",
@@ -78170,7 +78171,20 @@
   "https://www.creditoreal.com.br/vendas/imovel/terrenolote-comercial-em-partenon-porto-alegre-ag-303-cod-74210831",
   "https://www.creditoreal.com.br/vendas/imovel/terrenolote-comercial-em-tristeza-porto-alegre-ag-8-cod-74127734",
   "https://www.creditoreal.com.br/vendas/imovel/terrenolote-comercial-em-vila-ipiranga-porto-alegre-ag-7-cod-9943887",
-  "https://www.creditoreal.com.br/vendas/imovel/casa-em-sao-joao-porto-alegre-ag-210-cod-74005213"
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-aberta-dos-morros-porto-alegre-ag-7-cod-te1214",
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-aberta-dos-morros-porto-alegre-ag-7-cod-te1215",
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-aberta-dos-morros-porto-alegre-ag-7-cod-te1216",
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-aberta-dos-morros-porto-alegre-ag-7-cod-te1217",
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-aberta-dos-morros-porto-alegre-ag-7-cod-te1218",
+  "https://www.creditoreal.com.br/vendas/imovel/terreno-em-vila-nova-porto-alegre-ag-7-cod-te1070",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-centro-porto-alegre-ag-7-cod-ap7768",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cidade-baixa-porto-alegre-ag-7-cod-74208203",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cristo-redentor-porto-alegre-ag-34-cod-9981120",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-menino-deus-porto-alegre-ag-7-cod-ap11420",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-partenon-porto-alegre-ag-7-cod-ap11266",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-sao-joao-porto-alegre-ag-7-cod-74213118",
+  "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-teresopolis-porto-alegre-ag-7-cod-ap12796",
+  "https://www.creditoreal.com.br/vendas/imovel/salaconjunto-comercial-em-centro-porto-alegre-ag-7-cod-sa1495"
  ],
  "foxter": [
   "https://www.foxterciaimobiliaria.com.br/empreendimento/10030/condominio-arlete-r-cachoeirinha-vila-vista-alegre-condominio-vertical-zona-grande-porto-alegre",
@@ -119053,7 +119067,9 @@
   "https://www.terracini.com.br/imovel/terreno-porto-alegre/TE1968-TESI",
   "https://www.terracini.com.br/imovel/terreno-porto-alegre/TE1972-TESI",
   "https://www.terracini.com.br/imovel/terreno-porto-alegre/TE1975-TESI",
-  "https://www.terracini.com.br/imovel/terreno-porto-alegre/TE1977-TESI"
+  "https://www.terracini.com.br/imovel/terreno-porto-alegre/TE1977-TESI",
+  "https://www.terracini.com.br/imovel/apartamento-porto-alegre-2-quartos-78-m/AP25255-TESI",
+  "https://www.terracini.com.br/imovel/apartamento-porto-alegre-3-quartos-104-m/AP25256-TESI"
  ],
  "cpimoveis": [
   "https://www.cpimoveis.com.br//busca/poa/modo/compra/categoria/Apartamentos,Coberturas,Loft/cidade/Porto,Alegre/bairro/Jardim%20Lind%C3%B3ia/0//",
@@ -122753,7 +122769,8 @@
   "https://visualizeimoveis.com/imovel/6449",
   "https://visualizeimoveis.com/imovel/7563",
   "https://visualizeimoveis.com/imovel/8325",
-  "https://visualizeimoveis.com/imovel/8358"
+  "https://visualizeimoveis.com/imovel/8358",
+  "https://visualizeimoveis.com/imovel/8212"
  ],
  "peta": [
   "https://petaimoveis.com.br/apartamento-2-dormitorios-para-locacao-por-r-3200-00-paraviana",
