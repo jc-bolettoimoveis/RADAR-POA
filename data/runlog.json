@@ -1,21 +1,21 @@
 {
- "executado_em": "2026-12-19T00:03:25Z",
+ "executado_em": "2026-12-19T23:42:34Z",
  "sites": {
   "auxiliadora": {
    "nome": "Auxiliadora Predial",
    "status": "ok",
-   "novos": 0,
+   "novos": 25,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 43832,
-   "urls_imovel": 43832,
+   "urls_coletadas": 43797,
+   "urls_imovel": 43797,
    "exemplo_imovel": [
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/106275",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/152000",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/15708"
    ],
-   "reativados": 277,
-   "removidos": 61
+   "reativados": 70,
+   "removidos": 218
   },
   "guarida": {
    "nome": "Guarida Imóveis",
@@ -35,61 +35,60 @@
   "creditoreal": {
    "nome": "Crédito Real",
    "status": "ok",
-   "novos": 8,
+   "novos": 3,
    "erro": null,
    "metodo": "render(js)",
    "urls_coletadas": 55,
    "urls_imovel": 18,
    "exemplo_imovel": [
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-bela-vista-porto-alegre-ag-219-cod-74218358",
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-bom-fim-porto-alegre-ag-243-cod-9917404",
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cidade-baixa-porto-alegre-ag-243-cod-ap17196"
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-centro-historico-porto-alegre-ag-7-cod-74209734",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-centro-porto-alegre-ag-7-cod-ap7768",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cidade-baixa-porto-alegre-ag-7-cod-74208203"
    ],
    "removidos": 0
   },
   "foxter": {
    "nome": "Foxter Cia Imobiliária",
    "status": "ok",
-   "novos": 2,
+   "novos": 0,
    "erro": null,
    "metodo": "sitemap+listagem",
-   "urls_coletadas": 1034,
+   "urls_coletadas": 1035,
    "urls_imovel": 964,
    "exemplo_imovel": [
     "https://www.foxterciaimobiliaria.com.br/empreendimento/10064/empreendimento-residencial-florida-village-residencial-alvorada-bela-vista-condominio-vertical-grande-porto-alegre",
     "https://www.foxterciaimobiliaria.com.br/empreendimento/10675/condominio-primavera-alvorada-residencial-alvorada-formoza-condominio-horizontal-de-casas-grande-porto-alegre",
     "https://www.foxterciaimobiliaria.com.br/empreendimento/10677/condominio-mediterraneo-alvorada-residencial-alvorada-passo-do-feijo-condominio-vertical-grande-porto-alegre"
    ],
-   "removidos": 3
+   "removidos": 2
   },
   "noblesse": {
    "nome": "Noblesse Imóveis",
    "status": "ok",
-   "novos": 2,
+   "novos": 0,
    "erro": null,
    "metodo": "listagem",
    "paginas_lidas": {
     "/busca/comprar/cidade/porto-alegre/{n}/": 65,
     "/busca/alugar/cidade/porto-alegre/{n}/": 2
    },
-   "urls_coletadas": 756,
-   "urls_imovel": 737,
+   "urls_coletadas": 748,
+   "urls_imovel": 729,
    "exemplo_imovel": [
     "https://www.noblesse.com.br/imovel/apartamento-garden-para-comprar-auxiliadora-porto-alegre/35562/",
     "https://www.noblesse.com.br/imovel/apartamento-garden-para-comprar-auxiliadora-porto-alegre/37097/",
     "https://www.noblesse.com.br/imovel/apartamento-garden-para-comprar-bela-vista-porto-alegre/20982/"
    ],
-   "reativados": 5,
-   "removidos": 1
+   "removidos": 11
   },
   "veronez": {
    "nome": "Veronez Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 1,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 661,
-   "urls_imovel": 497,
+   "urls_coletadas": 660,
+   "urls_imovel": 496,
    "exemplo_imovel": [
     "https://www.veronezimoveis.com.br/imovel/14535/prime-wish-apartamento-2-dormitorios-sao-joao-porto-alegre",
     "https://www.veronezimoveis.com.br/imovel/14574/happy-apartamento-3-dormitorios-passo-da-areia-porto-alegre",
@@ -100,32 +99,33 @@
   "jsimas": {
    "nome": "J Simas Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 4,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 1842,
-   "urls_imovel": 1314,
+   "urls_coletadas": 1844,
+   "urls_imovel": 1316,
    "exemplo_imovel": [
     "https://www.jsimasimoveis.com.br/imovel/4211284/cobertura-venda-porto-alegre-rs-menino-deus",
     "https://www.jsimasimoveis.com.br/imovel/4211361/apartamento-venda-porto-alegre-rs-vila-sao-jose",
     "https://www.jsimasimoveis.com.br/imovel/4211461/apartamento-venda-porto-alegre-rs-humaita"
    ],
-   "removidos": 4
+   "removidos": 0
   },
   "novolar": {
    "nome": "Novo Lar Imóveis",
    "status": "ok",
-   "novos": 1,
+   "novos": 11,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 4141,
-   "urls_imovel": 3879,
+   "urls_coletadas": 4144,
+   "urls_imovel": 3882,
    "exemplo_imovel": [
     "https://imobiliarianovolar.net/imoveis-a-venda/xangri-la/rio-das-contas-quadra-119-lote-5/",
     "https://imobiliarianovolar.net/imovel/10010/",
     "https://imobiliarianovolar.net/imovel/10011/"
    ],
-   "removidos": 10
+   "reativados": 1,
+   "removidos": 3
   },
   "don": {
    "nome": "Don Imóveis",
@@ -140,7 +140,7 @@
     "https://donimoveis.com.br/empreendimentos/artur-rocha-1133-porto-alegre",
     "https://donimoveis.com.br/empreendimentos/atilio-1407-fase-2-porto-alegre"
    ],
-   "removidos": 1
+   "removidos": 48
   },
   "casaporto": {
    "nome": "Casa Porto Imobiliária",
@@ -160,7 +160,7 @@
   "sperinde": {
    "nome": "Sperinde Imóveis",
    "status": "ok",
-   "novos": 7,
+   "novos": 0,
    "erro": null,
    "metodo": "sitemap",
    "urls_coletadas": 1998,
@@ -190,22 +190,23 @@
   "urban": {
    "nome": "Urban Company",
    "status": "ok",
-   "novos": 0,
+   "novos": 1,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 14300,
-   "urls_imovel": 10070,
+   "urls_coletadas": 14289,
+   "urls_imovel": 10062,
    "exemplo_imovel": [
     "https://www.urban.imb.br/casas/porto-alegre/higienopolis/11-dormitorios",
     "https://www.urban.imb.br/empreendimento/10261/hotel-v3rso-by-emiliano-silveira-imoveis-exclusividades-boa-vista-porto-alegre",
     "https://www.urban.imb.br/empreendimento/10356/condominio-canto-dos-passaros-gafisa-jardim-carvalho-porto-alegre"
    ],
-   "removidos": 11
+   "reativados": 1,
+   "removidos": 0
   },
   "oneluxo": {
    "nome": "One Imóveis de Luxo",
    "status": "ok",
-   "novos": 49,
+   "novos": 14,
    "erro": null,
    "metodo": "sitemap",
    "urls_coletadas": 4318,
@@ -215,12 +216,12 @@
     "https://oneluxo.com.br/imovel/one10255-aluguel-cobertura-moinhos-de-vento-porto-alegre-rs-imoveis-residenciais/",
     "https://oneluxo.com.br/imovel/one10401-venda-casa-em-condominio-santa-tereza-porto-alegre-rs-imoveis-residenciais/"
    ],
-   "removidos": 100
+   "removidos": 44
   },
   "colnaghi": {
    "nome": "Colnaghi Imóveis",
    "status": "ok",
-   "novos": 10,
+   "novos": 0,
    "erro": null,
    "metodo": "render(js)",
    "urls_coletadas": 89,
@@ -254,17 +255,17 @@
   "bridge": {
    "nome": "Bridge Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 12,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 6764,
-   "urls_imovel": 6728,
+   "urls_coletadas": 6746,
+   "urls_imovel": 6710,
    "exemplo_imovel": [
     "https://www.bridgeimoveis.com.br/imovel/10050/with-inviting-home-libel-petropolis-porto-alegre",
     "https://www.bridgeimoveis.com.br/imovel/10090/cobertura-3-dormitorios-auxiliadora-porto-alegre",
     "https://www.bridgeimoveis.com.br/imovel/10174/chartres-concid-petropolis-porto-alegre"
    ],
-   "removidos": 2
+   "removidos": 0
   },
   "verabernardes": {
    "nome": "Vera Bernardes",
@@ -279,37 +280,37 @@
     "https://www.verabernardes.com.br/empreendimento/venda/40991/villa-arbo-tristeza-porto-alegre/",
     "https://www.verabernardes.com.br/empreendimento/venda/41139/terra-ville-golf-club-terra-ville-porto-alegre/"
    ],
-   "removidos": 1
+   "removidos": 0
   },
   "condotta": {
    "nome": "Condotta",
    "status": "ok",
    "novos": 0,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 64,
-   "urls_imovel": 29,
+   "metodo": "sitemap",
+   "urls_coletadas": 826,
+   "urls_imovel": 508,
    "exemplo_imovel": [
-    "https://www.condotta.com.br/imovel/apartamento-1-quartos-vila-nova-porto-alegre-AP1609",
-    "https://www.condotta.com.br/imovel/apartamento-2-quartos-cavalhada-porto-alegre-AP1607",
-    "https://www.condotta.com.br/imovel/apartamento-2-quartos-teresopolis-porto-alegre-AP1599"
+    "https://www.condotta.com.br/imovel/apartamento-1-quartos-bela-vista-porto-alegre-AP1600",
+    "https://www.condotta.com.br/imovel/apartamento-1-quartos-centro-porto-alegre-4493478",
+    "https://www.condotta.com.br/imovel/apartamento-1-quartos-cidade-baixa-porto-alegre-4493036"
    ],
    "removidos": 0
   },
   "morano": {
    "nome": "Morano Imobiliária",
    "status": "ok",
-   "novos": 1,
+   "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 1399,
+   "urls_coletadas": 1400,
    "urls_imovel": 799,
    "exemplo_imovel": [
     "https://www.morano.com.br/imovel/andar-corporativo/locacao/porto-alegre/rs/cristal/AC0010_MORA",
     "https://www.morano.com.br/imovel/andar-corporativo/locacao/porto-alegre/rs/higienopolis/AC0015_MORA",
     "https://www.morano.com.br/imovel/andar-corporativo/venda-e-locacao/porto-alegre/rs/centro-historico/AC0003_MORA"
    ],
-   "removidos": 0
+   "removidos": 1
   },
   "terracini": {
    "nome": "Imobiliária Terracini",
@@ -317,14 +318,15 @@
    "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 2475,
-   "urls_imovel": 2268,
+   "urls_coletadas": 2463,
+   "urls_imovel": 2257,
    "exemplo_imovel": [
     "https://www.terracini.com.br/empreendimento/nova-olaria-residences-apartamentos-porto-alegre/17547716-TESI",
     "https://www.terracini.com.br/imovel/apartamento-cachoeirinha-2-quartos-43-m/AP2246-TESI",
     "https://www.terracini.com.br/imovel/apartamento-canoas-1-quarto-40-m/AP24686-TESI"
    ],
-   "removidos": 8
+   "reativados": 1,
+   "removidos": 0
   },
   "cpimoveis": {
    "nome": "CP Imóveis",
@@ -359,21 +361,20 @@
   "garcia": {
    "nome": "Garcia Imóveis",
    "status": "ok",
-   "novos": 4,
+   "novos": 0,
    "erro": null,
    "metodo": "listagem",
    "paginas_lidas": {
     "/busca/comprar/cidade/porto-alegre/{n}/": 55,
     "/busca/alugar/cidade/porto-alegre/{n}/": 28
    },
-   "urls_coletadas": 924,
-   "urls_imovel": 891,
+   "urls_coletadas": 925,
+   "urls_imovel": 892,
    "exemplo_imovel": [
     "https://www.garciaimoveisrs.com.br/imovel/10034/sala-comercial-para-comprar-ou-alugar-com-43m-no-bairro-sarandi-em-porto-alegre/",
     "https://www.garciaimoveisrs.com.br/imovel/10181/terreno-para-comprar-com-522m-no-bairro-cristo-redentor-em-porto-alegre/",
     "https://www.garciaimoveisrs.com.br/imovel/10388/casa-para-comprar-ou-alugar-com-242m-no-bairro-ecoville-em-porto-alegre/"
    ],
-   "reativados": 7,
    "removidos": 1
   },
   "zonanorte": {
@@ -394,22 +395,23 @@
   "visualize": {
    "nome": "Visualize Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 10,
    "erro": null,
    "metodo": "listagem",
-   "urls_coletadas": 50,
-   "urls_imovel": 24,
+   "urls_coletadas": 52,
+   "urls_imovel": 26,
    "exemplo_imovel": [
     "https://visualizeimoveis.com/empreendimento/34563",
-    "https://visualizeimoveis.com/empreendimento/63637",
-    "https://visualizeimoveis.com/empreendimento/67023"
+    "https://visualizeimoveis.com/empreendimento/42283",
+    "https://visualizeimoveis.com/empreendimento/42369"
    ],
+   "reativados": 3,
    "removidos": 0
   },
   "private": {
    "nome": "Private Imóveis",
    "status": "ok",
-   "novos": 1,
+   "novos": 0,
    "erro": null,
    "metodo": "render(js)",
    "urls_coletadas": 51,
@@ -444,14 +446,14 @@
     "/busca/comprar/site/poa/cidade/porto-alegre/{n}/": 110,
     "/busca/alugar/site/poa/cidade/porto-alegre/{n}/": 52
    },
-   "urls_coletadas": 1912,
-   "urls_imovel": 1892,
+   "urls_coletadas": 1910,
+   "urls_imovel": 1890,
    "exemplo_imovel": [
     "https://www.luxtonimoveis.com.br/imovel/10930/apartamento-com-776m-no-bairro-moinhos-de-vento-em-porto-alegre_poa/venda/",
     "https://www.luxtonimoveis.com.br/imovel/10952/terreno-com-3113m-no-bairro-humaita-em-porto-alegre_poa/venda/",
     "https://www.luxtonimoveis.com.br/imovel/11066/apartamento-com-126m-no-bairro-tres-figueiras-em-porto-alegre_poa/venda/"
    ],
-   "removidos": 0
+   "removidos": 1
   },
   "albert": {
    "nome": "Albert Imóveis",
@@ -471,48 +473,45 @@
   "lyon": {
    "nome": "Lyon Imóveis",
    "status": "ok",
-   "novos": 1,
+   "novos": 3,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 3029,
-   "urls_imovel": 2988,
+   "urls_coletadas": 3028,
+   "urls_imovel": 2987,
    "exemplo_imovel": [
     "https://lyonimoveis.com.br/imovel/a-2-quadras-do-parcao/LF0009",
     "https://lyonimoveis.com.br/imovel/all-lindoia/AP1775",
     "https://lyonimoveis.com.br/imovel/ampla-cobertura-para-venda-no-bairro-boa-vista/CO0055-1"
    ],
-   "removidos": 9
+   "reativados": 1,
+   "removidos": 1
   }
  },
  "cruzamento": {
   "saneamento": {
-   "enderecos_sede_removidos": 24,
+   "enderecos_sede_removidos": 22,
    "fotos_logo_removidas": 0,
    "sedes_auto_detectadas": 0,
-   "coordenadas_invalidas_removidas": 2
+   "coordenadas_invalidas_removidas": 20
   },
-  "site_proprio_urls": 22099,
-  "site_proprio": 22099,
-  "portal_rgi_urls": 18999,
-  "portal_rgi": 18999,
-  "base_total": 41098,
-  "mudancas_status": 30,
+  "site_proprio_urls": 22107,
+  "site_proprio": 22107,
+  "portal_rgi_urls": 18989,
+  "portal_rgi": 18989,
+  "base_total": 41096,
+  "mudancas_status": 85,
   "localizacao": {
-   "dicionario": 2661,
-   "resolvidos_interno": 10,
+   "dicionario": 3020,
+   "resolvidos_interno": 18,
    "resolvidos_google": 0,
    "resolvidos_osm": 3,
    "google_consultas": 0,
-   "osm_consultas": 2,
+   "osm_consultas": 0,
    "google_ativo": false
   }
  },
  "alertas": {
-  "mensagens": 10,
-  "callmebot_enviadas": 9,
-  "erros": [
-   "callmebot 555191510553: HTTP 403"
-  ],
-  "obs": "nenhum canal configurado — mensagem apenas no log"
+  "mensagens": 5,
+  "callmebot_enviadas": 5
  }
 }
