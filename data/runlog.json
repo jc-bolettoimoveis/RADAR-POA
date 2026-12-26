@@ -1,20 +1,21 @@
 {
- "executado_em": "2026-12-25T17:00:17Z",
+ "executado_em": "2026-12-26T00:49:22Z",
  "sites": {
   "auxiliadora": {
    "nome": "Auxiliadora Predial",
    "status": "ok",
-   "novos": 1,
+   "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 44142,
-   "urls_imovel": 44142,
+   "urls_coletadas": 44064,
+   "urls_imovel": 44064,
    "exemplo_imovel": [
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/106275",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/152000",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/15708"
    ],
-   "removidos": 362
+   "reativados": 273,
+   "removidos": 2
   },
   "guarida": {
    "nome": "Guarida Imóveis",
@@ -34,15 +35,15 @@
   "creditoreal": {
    "nome": "Crédito Real",
    "status": "ok",
-   "novos": 2,
+   "novos": 7,
    "erro": null,
    "metodo": "render(js)",
    "urls_coletadas": 55,
    "urls_imovel": 18,
    "exemplo_imovel": [
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cavalhada-porto-alegre-ag-300-cod-74202476",
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cavalhada-porto-alegre-ag-300-cod-74206143",
-    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-higienopolis-porto-alegre-ag-300-cod-74070660"
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-chacara-das-pedras-porto-alegre-ag-243-cod-9927941",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-cristo-redentor-porto-alegre-ag-243-cod-9908980",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-floresta-porto-alegre-ag-34-cod-74218077"
    ],
    "reativados": 2,
    "removidos": 0
@@ -69,7 +70,7 @@
    "erro": null,
    "metodo": "listagem",
    "paginas_lidas": {
-    "/busca/comprar/cidade/porto-alegre/{n}/": 65,
+    "/busca/comprar/cidade/porto-alegre/{n}/": 64,
     "/busca/alugar/cidade/porto-alegre/{n}/": 2
    },
    "urls_coletadas": 762,
@@ -79,6 +80,7 @@
     "https://www.noblesse.com.br/imovel/apartamento-garden-para-comprar-auxiliadora-porto-alegre/37097/",
     "https://www.noblesse.com.br/imovel/apartamento-garden-para-comprar-bela-vista-porto-alegre/20982/"
    ],
+   "reativados": 1,
    "removidos": 0
   },
   "veronez": {
@@ -86,9 +88,14 @@
    "status": "ok",
    "novos": 0,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
+   "metodo": "sitemap",
+   "urls_coletadas": 262,
+   "urls_imovel": 208,
+   "exemplo_imovel": [
+    "https://www.veronezimoveis.com.br/imovel/19843/lucas-by-yoo-loft-1-dormitorio-mont-serrat-porto-alegre",
+    "https://www.veronezimoveis.com.br/imovel/19845/edificio-perimetral-apartamento-2-dormitorios-centro-historico-porto-alegre",
+    "https://www.veronezimoveis.com.br/imovel/19863/condominio-padre-chagas-35-salas-conjuntos-moinhos-de-vento-porto-alegre"
+   ],
    "removidos": 0
   },
   "jsimas": {
@@ -112,8 +119,8 @@
    "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 4129,
-   "urls_imovel": 3864,
+   "urls_coletadas": 4127,
+   "urls_imovel": 3862,
    "exemplo_imovel": [
     "https://imobiliarianovolar.net/imoveis-a-venda/xangri-la/rio-das-contas-quadra-119-lote-5/",
     "https://imobiliarianovolar.net/imovel/10010/",
@@ -134,7 +141,7 @@
     "https://donimoveis.com.br/empreendimentos/artur-rocha-1133-porto-alegre",
     "https://donimoveis.com.br/empreendimentos/atilio-1407-fase-2-porto-alegre"
    ],
-   "removidos": 2
+   "removidos": 0
   },
   "casaporto": {
    "nome": "Casa Porto Imobiliária",
@@ -186,19 +193,29 @@
    "status": "ok",
    "novos": 0,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
-   "removidos": 0
+   "metodo": "sitemap",
+   "urls_coletadas": 14274,
+   "urls_imovel": 10045,
+   "exemplo_imovel": [
+    "https://www.urban.imb.br/casas/porto-alegre/higienopolis/11-dormitorios",
+    "https://www.urban.imb.br/empreendimento/10261/hotel-v3rso-by-emiliano-silveira-imoveis-exclusividades-boa-vista-porto-alegre",
+    "https://www.urban.imb.br/empreendimento/10356/condominio-canto-dos-passaros-gafisa-jardim-carvalho-porto-alegre"
+   ],
+   "removidos": 8
   },
   "oneluxo": {
    "nome": "One Imóveis de Luxo",
    "status": "ok",
-   "novos": 0,
+   "novos": 10,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
+   "metodo": "sitemap",
+   "urls_coletadas": 4203,
+   "urls_imovel": 3243,
+   "exemplo_imovel": [
+    "https://oneluxo.com.br/30a-edicao-casa-cor-rs-acontece-em-casa-centenaria-de-porto-alegre/",
+    "https://oneluxo.com.br/imovel/one10255-aluguel-cobertura-moinhos-de-vento-porto-alegre-rs-imoveis-residenciais/",
+    "https://oneluxo.com.br/imovel/one10401-venda-casa-em-condominio-santa-tereza-porto-alegre-rs-imoveis-residenciais/"
+   ],
    "removidos": 0
   },
   "colnaghi": {
@@ -313,7 +330,7 @@
     "https://www.terracini.com.br/imovel/apartamento-cachoeirinha-2-quartos-43-m/AP2246-TESI",
     "https://www.terracini.com.br/imovel/apartamento-canoas-1-quarto-40-m/AP24686-TESI"
    ],
-   "removidos": 0
+   "removidos": 8
   },
   "cpimoveis": {
    "nome": "CP Imóveis",
@@ -382,17 +399,16 @@
   "visualize": {
    "nome": "Visualize Imóveis",
    "status": "ok",
-   "novos": 8,
+   "novos": 0,
    "erro": null,
    "metodo": "listagem",
-   "urls_coletadas": 50,
-   "urls_imovel": 24,
+   "urls_coletadas": 51,
+   "urls_imovel": 25,
    "exemplo_imovel": [
-    "https://visualizeimoveis.com/empreendimento/48339",
-    "https://visualizeimoveis.com/empreendimento/49861",
-    "https://visualizeimoveis.com/empreendimento/58318"
+    "https://visualizeimoveis.com/empreendimento/43407",
+    "https://visualizeimoveis.com/empreendimento/58318",
+    "https://visualizeimoveis.com/empreendimento/61692"
    ],
-   "reativados": 4,
    "removidos": 0
   },
   "private": {
@@ -415,9 +431,12 @@
    "status": "ok",
    "novos": 0,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
+   "metodo": "sitemap",
+   "urls_coletadas": 63,
+   "urls_imovel": 1,
+   "exemplo_imovel": [
+    "https://housin360.com.br/square-garden-housin360-a-imobiliaria-da-melnick/"
+   ],
    "removidos": 0
   },
   "luxton": {
@@ -445,7 +464,7 @@
    "novos": 0,
    "erro": null,
    "metodo": "sitemap+listagem",
-   "urls_coletadas": 76,
+   "urls_coletadas": 75,
    "urls_imovel": 4,
    "exemplo_imovel": [
     "https://www.albertimoveis.com.br/empreendimento/21512/tree-haus-porsche-consulting/",
@@ -467,34 +486,38 @@
     "https://lyonimoveis.com.br/imovel/all-lindoia/AP1775",
     "https://lyonimoveis.com.br/imovel/ampla-cobertura-para-venda-no-bairro-boa-vista/CO0055-1"
    ],
-   "removidos": 0
+   "removidos": 2
   }
  },
  "cruzamento": {
   "saneamento": {
-   "enderecos_sede_removidos": 21,
+   "enderecos_sede_removidos": 40,
    "fotos_logo_removidas": 0,
    "sedes_auto_detectadas": 0,
-   "coordenadas_invalidas_removidas": 8
+   "coordenadas_invalidas_removidas": 7
   },
   "site_proprio_urls": 22070,
   "site_proprio": 22070,
   "portal_rgi_urls": 18989,
   "portal_rgi": 18989,
   "base_total": 41059,
-  "mudancas_status": 13,
+  "mudancas_status": 10,
   "localizacao": {
-   "dicionario": 3420,
-   "resolvidos_interno": 12,
+   "dicionario": 3427,
+   "resolvidos_interno": 761,
    "resolvidos_google": 0,
    "resolvidos_osm": 3,
    "google_consultas": 0,
-   "osm_consultas": 0,
+   "osm_consultas": 1,
    "google_ativo": false
   }
  },
  "alertas": {
-  "mensagens": 2,
-  "callmebot_enviadas": 2
+  "mensagens": 4,
+  "callmebot_enviadas": 3,
+  "erros": [
+   "callmebot 555191510553: HTTP 403"
+  ],
+  "obs": "nenhum canal configurado — mensagem apenas no log"
  }
 }
