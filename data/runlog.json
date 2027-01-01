@@ -1,54 +1,49 @@
 {
- "executado_em": "2027-01-01T01:47:51Z",
+ "executado_em": "2027-01-01T17:53:51Z",
  "sites": {
   "auxiliadora": {
    "nome": "Auxiliadora Predial",
-   "status": "linha_de_base",
+   "status": "ok",
    "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 44135,
-   "urls_imovel": 44135,
+   "urls_coletadas": 44096,
+   "urls_imovel": 44096,
    "exemplo_imovel": [
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/106275",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/152000",
     "https://www.auxiliadorapredial.com.br/imovel/aluguel/15708"
    ],
-   "obs": "recalibrado: nova linha de base",
-   "estoque_inicial": 44135
+   "reativados": 63,
+   "removidos": 34
   },
   "guarida": {
    "nome": "Guarida Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 8,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 20226,
-   "urls_imovel": 20208,
+   "urls_coletadas": 20227,
+   "urls_imovel": 20209,
    "exemplo_imovel": [
     "https://guarida.com.br/imovel/alugar/aberta-dos-morros-porto-alegre-rs/casa-sobrado/26190",
     "https://guarida.com.br/imovel/alugar/aberta-dos-morros-porto-alegre-rs/loja-ponto-comercial/21631",
     "https://guarida.com.br/imovel/alugar/agronomia-porto-alegre-rs/apartamento/25765"
    ],
-   "removidos": 14
+   "removidos": 0
   },
   "creditoreal": {
    "nome": "Crédito Real",
    "status": "ok",
-   "novos": 0,
+   "novos": 4,
    "erro": null,
    "metodo": "render(js)",
-   "urls_coletadas": 22,
-   "urls_imovel": 0,
-   "exemplos_urls": [
-    "https://www.creditoreal.com.br/",
-    "https://www.creditoreal.com.br/agencias-imobiliarias",
-    "https://www.creditoreal.com.br/alugafacil",
-    "https://www.creditoreal.com.br/alugueis",
-    "https://www.creditoreal.com.br/alugueis/comercial",
-    "https://www.creditoreal.com.br/alugueis/downloads",
-    "https://www.creditoreal.com.br/alugueis/residencial",
-    "https://www.creditoreal.com.br/anunciar-imovel"
+   "urls_coletadas": 55,
+   "urls_imovel": 18,
+   "exemplo_imovel": [
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-bom-fim-porto-alegre-ag-300-cod-74218349",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-camaqua-porto-alegre-ag-300-cod-74218364",
+    "https://www.creditoreal.com.br/vendas/imovel/apartamento-em-camaqua-porto-alegre-ag-300-cod-9890185"
    ],
    "removidos": 0
   },
@@ -65,7 +60,7 @@
     "https://www.foxterciaimobiliaria.com.br/empreendimento/10675/condominio-primavera-alvorada-residencial-alvorada-formoza-condominio-horizontal-de-casas-grande-porto-alegre",
     "https://www.foxterciaimobiliaria.com.br/empreendimento/10677/condominio-mediterraneo-alvorada-residencial-alvorada-passo-do-feijo-condominio-vertical-grande-porto-alegre"
    ],
-   "removidos": 1
+   "removidos": 0
   },
   "noblesse": {
    "nome": "Noblesse Imóveis",
@@ -114,7 +109,7 @@
     "https://www.jsimasimoveis.com.br/imovel/4211361/apartamento-venda-porto-alegre-rs-vila-sao-jose",
     "https://www.jsimasimoveis.com.br/imovel/4211461/apartamento-venda-porto-alegre-rs-humaita"
    ],
-   "removidos": 1
+   "removidos": 0
   },
   "novolar": {
    "nome": "Novo Lar Imóveis",
@@ -129,7 +124,8 @@
     "https://imobiliarianovolar.net/imovel/10010/",
     "https://imobiliarianovolar.net/imovel/10011/"
    ],
-   "removidos": 10
+   "reativados": 1,
+   "removidos": 1
   },
   "don": {
    "nome": "Don Imóveis",
@@ -192,24 +188,29 @@
    "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 14277,
-   "urls_imovel": 10045,
+   "urls_coletadas": 14275,
+   "urls_imovel": 10043,
    "exemplo_imovel": [
     "https://www.urban.imb.br/casas/porto-alegre/higienopolis/11-dormitorios",
     "https://www.urban.imb.br/empreendimento/10261/hotel-v3rso-by-emiliano-silveira-imoveis-exclusividades-boa-vista-porto-alegre",
     "https://www.urban.imb.br/empreendimento/10356/condominio-canto-dos-passaros-gafisa-jardim-carvalho-porto-alegre"
    ],
-   "removidos": 13
+   "removidos": 0
   },
   "oneluxo": {
    "nome": "One Imóveis de Luxo",
    "status": "ok",
-   "novos": 0,
+   "novos": 2,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
-   "removidos": 0
+   "metodo": "sitemap",
+   "urls_coletadas": 4197,
+   "urls_imovel": 3238,
+   "exemplo_imovel": [
+    "https://oneluxo.com.br/30a-edicao-casa-cor-rs-acontece-em-casa-centenaria-de-porto-alegre/",
+    "https://oneluxo.com.br/imovel/one10255-aluguel-cobertura-moinhos-de-vento-porto-alegre-rs-imoveis-residenciais/",
+    "https://oneluxo.com.br/imovel/one10401-venda-casa-em-condominio-santa-tereza-porto-alegre-rs-imoveis-residenciais/"
+   ],
+   "removidos": 9
   },
   "colnaghi": {
    "nome": "Colnaghi Imóveis",
@@ -308,22 +309,22 @@
     "https://www.morano.com.br/imovel/andar-corporativo/locacao/porto-alegre/rs/higienopolis/AC0015_MORA",
     "https://www.morano.com.br/imovel/andar-corporativo/venda-e-locacao/porto-alegre/rs/centro-historico/AC0003_MORA"
    ],
-   "removidos": 1
+   "removidos": 0
   },
   "terracini": {
    "nome": "Imobiliária Terracini",
    "status": "ok",
-   "novos": 0,
+   "novos": 1,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 2438,
-   "urls_imovel": 2236,
+   "urls_coletadas": 2439,
+   "urls_imovel": 2237,
    "exemplo_imovel": [
     "https://www.terracini.com.br/empreendimento/nova-olaria-residences-apartamentos-porto-alegre/17547716-TESI",
     "https://www.terracini.com.br/imovel/apartamento-cachoeirinha-2-quartos-43-m/AP2246-TESI",
     "https://www.terracini.com.br/imovel/apartamento-canoas-1-quarto-40-m/AP24686-TESI"
    ],
-   "removidos": 13
+   "removidos": 4
   },
   "cpimoveis": {
    "nome": "CP Imóveis",
@@ -387,16 +388,17 @@
   "visualize": {
    "nome": "Visualize Imóveis",
    "status": "ok",
-   "novos": 0,
+   "novos": 11,
    "erro": null,
    "metodo": "listagem",
-   "urls_coletadas": 52,
-   "urls_imovel": 26,
+   "urls_coletadas": 50,
+   "urls_imovel": 24,
    "exemplo_imovel": [
-    "https://visualizeimoveis.com/empreendimento/42513",
-    "https://visualizeimoveis.com/empreendimento/43407",
-    "https://visualizeimoveis.com/empreendimento/48339"
+    "https://visualizeimoveis.com/empreendimento/37723",
+    "https://visualizeimoveis.com/empreendimento/47313",
+    "https://visualizeimoveis.com/empreendimento/67023"
    ],
+   "reativados": 1,
    "removidos": 0
   },
   "private": {
@@ -419,9 +421,12 @@
    "status": "ok",
    "novos": 0,
    "erro": null,
-   "metodo": "listagem",
-   "urls_coletadas": 0,
-   "urls_imovel": 0,
+   "metodo": "sitemap",
+   "urls_coletadas": 63,
+   "urls_imovel": 1,
+   "exemplo_imovel": [
+    "https://housin360.com.br/square-garden-housin360-a-imobiliaria-da-melnick/"
+   ],
    "removidos": 0
   },
   "luxton": {
@@ -434,14 +439,14 @@
     "/busca/comprar/site/poa/cidade/porto-alegre/{n}/": 110,
     "/busca/alugar/site/poa/cidade/porto-alegre/{n}/": 52
    },
-   "urls_coletadas": 1910,
-   "urls_imovel": 1890,
+   "urls_coletadas": 1851,
+   "urls_imovel": 1831,
    "exemplo_imovel": [
     "https://www.luxtonimoveis.com.br/imovel/10930/apartamento-com-776m-no-bairro-moinhos-de-vento-em-porto-alegre_poa/venda/",
     "https://www.luxtonimoveis.com.br/imovel/10952/terreno-com-3113m-no-bairro-humaita-em-porto-alegre_poa/venda/",
     "https://www.luxtonimoveis.com.br/imovel/11066/apartamento-com-126m-no-bairro-tres-figueiras-em-porto-alegre_poa/venda/"
    ],
-   "removidos": 0
+   "removidos": 1
   },
   "albert": {
    "nome": "Albert Imóveis",
@@ -464,32 +469,32 @@
    "novos": 0,
    "erro": null,
    "metodo": "sitemap",
-   "urls_coletadas": 3529,
-   "urls_imovel": 2967,
+   "urls_coletadas": 3528,
+   "urls_imovel": 2966,
    "exemplo_imovel": [
     "https://lyonimoveis.com.br/imovel/a-2-quadras-do-parcao/LF0009",
     "https://lyonimoveis.com.br/imovel/all-lindoia/AP1775",
     "https://lyonimoveis.com.br/imovel/ampla-cobertura-para-venda-no-bairro-boa-vista/CO0055-1"
    ],
-   "removidos": 2
+   "removidos": 0
   }
  },
  "cruzamento": {
   "saneamento": {
-   "enderecos_sede_removidos": 28,
+   "enderecos_sede_removidos": 14,
    "fotos_logo_removidas": 0,
    "sedes_auto_detectadas": 0,
-   "coordenadas_invalidas_removidas": 2
+   "coordenadas_invalidas_removidas": 9
   },
   "site_proprio_urls": 21628,
   "site_proprio": 21628,
   "portal_rgi_urls": 18949,
   "portal_rgi": 18949,
   "base_total": 40577,
-  "mudancas_status": 3,
+  "mudancas_status": 19,
   "localizacao": {
    "dicionario": 3466,
-   "resolvidos_interno": 4,
+   "resolvidos_interno": 9,
    "resolvidos_google": 0,
    "resolvidos_osm": 3,
    "google_consultas": 0,
@@ -498,7 +503,7 @@
   }
  },
  "alertas": {
-  "mensagens": 2,
-  "callmebot_enviadas": 2
+  "mensagens": 3,
+  "callmebot_enviadas": 3
  }
 }
